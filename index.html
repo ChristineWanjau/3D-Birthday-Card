@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Birthday Card</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="container">
+        <div id="loading">
+            <div class="loader"></div>
+            <p>Loading your fabulous<br/>birthday surprise! 💖</p>
+        </div>
+        
+        <div id="ui-overlay">
+            <h1 id="birthday-message">💖 Happy Birthday 💖</h1>
+            <div id="controls">
+                <button id="confetti-btn">💕 Sparkle Party</button>
+            </div>
+            <p id="instructions">Drag to spin around • Scroll to zoom<br/>💋 Blow kisses into mic to blow out candles! 💋</p>
+        </div>
+
+        <canvas id="three-canvas"></canvas>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/FontLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/geometries/TextGeometry.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
